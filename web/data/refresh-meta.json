@@ -1,7 +1,7 @@
 {
   "success": true,
-  "startedAt": "2026-12-09T07:46:50.155044+00:00",
-  "refreshDate": "2026-12-09",
+  "startedAt": "2026-12-10T11:23:21.137571+00:00",
+  "refreshDate": "2026-12-10",
   "rootDir": ".",
   "tasks": [
     {
@@ -15,10 +15,10 @@
       "refreshSucceeded": true,
       "usedCachedOutputs": false,
       "cachedSeries": [],
-      "durationSeconds": 2.34,
+      "durationSeconds": 1.68,
       "stdout": [
-        "Wrote 39840 rows to ./web/data/sp500.csv via Yahoo Finance fallback",
-        "Wrote 10377 rows to ./web/data/nasdaq100.csv via Yahoo Finance fallback"
+        "Wrote 39841 rows to ./web/data/sp500.csv via Yahoo Finance fallback",
+        "Wrote 10378 rows to ./web/data/nasdaq100.csv via Yahoo Finance fallback"
       ],
       "stderr": [],
       "returnCode": 0,
@@ -27,10 +27,10 @@
         {
           "attempt": 1,
           "success": true,
-          "durationSeconds": 2.28,
+          "durationSeconds": 1.6,
           "stdout": [
-            "Wrote 39840 rows to ./web/data/sp500.csv via Yahoo Finance fallback",
-            "Wrote 10377 rows to ./web/data/nasdaq100.csv via Yahoo Finance fallback"
+            "Wrote 39841 rows to ./web/data/sp500.csv via Yahoo Finance fallback",
+            "Wrote 10378 rows to ./web/data/nasdaq100.csv via Yahoo Finance fallback"
           ],
           "stderr": [],
           "returnCode": 0
@@ -41,8 +41,8 @@
           "seriesId": "sp500_price",
           "ok": true,
           "reason": "fresh",
-          "rows": 39840,
-          "end": "2026-12-08",
+          "rows": 39841,
+          "end": "2026-12-09",
           "stalenessDays": 1,
           "file": "./web/data/sp500.csv",
           "maxStalenessDays": 7
@@ -51,8 +51,8 @@
           "seriesId": "nasdaq100_price",
           "ok": true,
           "reason": "fresh",
-          "rows": 10377,
-          "end": "2026-12-08",
+          "rows": 10378,
+          "end": "2026-12-09",
           "stalenessDays": 1,
           "file": "./web/data/nasdaq100.csv",
           "maxStalenessDays": 7
@@ -70,10 +70,10 @@
       "refreshSucceeded": true,
       "usedCachedOutputs": false,
       "cachedSeries": [],
-      "durationSeconds": 0.52,
+      "durationSeconds": 0.48,
       "stdout": [
-        "Wrote 9807 rows to ./web/data/sp500-total-return.csv",
-        "Wrote 6981 rows to ./web/data/nasdaq100-total-return.csv",
+        "Wrote 9808 rows to ./web/data/sp500-total-return.csv",
+        "Wrote 6982 rows to ./web/data/nasdaq100-total-return.csv",
         "S&P 500 total return source: Yahoo Finance ^SP500TR (official S&P 500 TR concept maps to SPXT)",
         "Nasdaq-100 total return source: https://indexes.nasdaq.com/Index/History/XNDX"
       ],
@@ -84,10 +84,10 @@
         {
           "attempt": 1,
           "success": true,
-          "durationSeconds": 0.47,
+          "durationSeconds": 0.39,
           "stdout": [
-            "Wrote 9807 rows to ./web/data/sp500-total-return.csv",
-            "Wrote 6981 rows to ./web/data/nasdaq100-total-return.csv",
+            "Wrote 9808 rows to ./web/data/sp500-total-return.csv",
+            "Wrote 6982 rows to ./web/data/nasdaq100-total-return.csv",
             "S&P 500 total return source: Yahoo Finance ^SP500TR (official S&P 500 TR concept maps to SPXT)",
             "Nasdaq-100 total return source: https://indexes.nasdaq.com/Index/History/XNDX"
           ],
@@ -100,8 +100,8 @@
           "seriesId": "sp500_total_return",
           "ok": true,
           "reason": "fresh",
-          "rows": 9807,
-          "end": "2026-12-08",
+          "rows": 9808,
+          "end": "2026-12-09",
           "stalenessDays": 1,
           "file": "./web/data/sp500-total-return.csv",
           "maxStalenessDays": 7
@@ -110,8 +110,8 @@
           "seriesId": "nasdaq100_total_return",
           "ok": true,
           "reason": "fresh",
-          "rows": 6981,
-          "end": "2026-12-08",
+          "rows": 6982,
+          "end": "2026-12-09",
           "stalenessDays": 1,
           "file": "./web/data/nasdaq100-total-return.csv",
           "maxStalenessDays": 7
@@ -129,42 +129,46 @@
       "refreshSucceeded": true,
       "usedCachedOutputs": false,
       "cachedSeries": [],
-      "durationSeconds": 7.59,
+      "durationSeconds": 71.98,
       "stdout": [
-        "Wrote 5327 raw rows to ./web/data/hs300.csv",
-        "Wrote 5266 raw rows to ./web/data/hs300-total-return.csv",
-        "Wrote 11875 raw rows to ./web/data/nikkei225.csv",
-        "Wrote 11854 raw rows to ./web/data/nikkei225-total-return.csv",
+        "Wrote 5328 raw rows to ./web/data/hs300.csv",
+        "Wrote 5268 raw rows to ./web/data/hs300-total-return.csv",
+        "Wrote 11876 raw rows to ./web/data/nikkei225.csv",
+        "Wrote 11855 raw rows to ./web/data/nikkei225-total-return.csv",
         "Wrote 11466 raw rows to ./web/data/usdcny.csv",
         "Wrote 14020 raw rows to ./web/data/usdjpy.csv",
-        "HS300 price source: Eastmoney historical kline for 000300",
+        "HS300 price source: CSI official 000300 history",
         "HS300 total return source: CSI official H00300 history",
         "Nikkei 225 price source: Nikkei official daily price CSV",
         "Nikkei 225 total return source: Nikkei official daily CSV + monthly CSV + official monthly report anchors + pre-2012 calibrated backfill from official price history",
         "FX sources: FRED DEXCHUS and DEXJPUS"
       ],
-      "stderr": [],
+      "stderr": [
+        "HS300 source unavailable or unhealthy: Eastmoney historical kline for 000300: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=60)"
+      ],
       "returnCode": 0,
       "attemptCount": 1,
       "attempts": [
         {
           "attempt": 1,
           "success": true,
-          "durationSeconds": 7.54,
+          "durationSeconds": 71.89,
           "stdout": [
-            "Wrote 5327 raw rows to ./web/data/hs300.csv",
-            "Wrote 5266 raw rows to ./web/data/hs300-total-return.csv",
-            "Wrote 11875 raw rows to ./web/data/nikkei225.csv",
-            "Wrote 11854 raw rows to ./web/data/nikkei225-total-return.csv",
+            "Wrote 5328 raw rows to ./web/data/hs300.csv",
+            "Wrote 5268 raw rows to ./web/data/hs300-total-return.csv",
+            "Wrote 11876 raw rows to ./web/data/nikkei225.csv",
+            "Wrote 11855 raw rows to ./web/data/nikkei225-total-return.csv",
             "Wrote 11466 raw rows to ./web/data/usdcny.csv",
             "Wrote 14020 raw rows to ./web/data/usdjpy.csv",
-            "HS300 price source: Eastmoney historical kline for 000300",
+            "HS300 price source: CSI official 000300 history",
             "HS300 total return source: CSI official H00300 history",
             "Nikkei 225 price source: Nikkei official daily price CSV",
             "Nikkei 225 total return source: Nikkei official daily CSV + monthly CSV + official monthly report anchors + pre-2012 calibrated backfill from official price history",
             "FX sources: FRED DEXCHUS and DEXJPUS"
           ],
-          "stderr": [],
+          "stderr": [
+            "HS300 source unavailable or unhealthy: Eastmoney historical kline for 000300: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=60)"
+          ],
           "returnCode": 0
         }
       ],
@@ -173,8 +177,8 @@
           "seriesId": "hs300_price",
           "ok": true,
           "reason": "fresh",
-          "rows": 5327,
-          "end": "2026-12-09",
+          "rows": 5328,
+          "end": "2026-12-10",
           "stalenessDays": 0,
           "file": "./web/data/hs300.csv",
           "maxStalenessDays": 7
@@ -183,9 +187,9 @@
           "seriesId": "hs300_total_return",
           "ok": true,
           "reason": "fresh",
-          "rows": 5266,
-          "end": "2026-12-08",
-          "stalenessDays": 1,
+          "rows": 5268,
+          "end": "2026-12-10",
+          "stalenessDays": 0,
           "file": "./web/data/hs300-total-return.csv",
           "maxStalenessDays": 7
         },
@@ -193,8 +197,8 @@
           "seriesId": "nikkei225_price",
           "ok": true,
           "reason": "fresh",
-          "rows": 11875,
-          "end": "2026-12-09",
+          "rows": 11876,
+          "end": "2026-12-10",
           "stalenessDays": 0,
           "file": "./web/data/nikkei225.csv",
           "maxStalenessDays": 7
@@ -203,8 +207,8 @@
           "seriesId": "nikkei225_total_return",
           "ok": true,
           "reason": "fresh",
-          "rows": 11853,
-          "end": "2026-12-09",
+          "rows": 11854,
+          "end": "2026-12-10",
           "stalenessDays": 0,
           "file": "./web/data/nikkei225-total-return.csv",
           "maxStalenessDays": 7
@@ -215,7 +219,7 @@
           "reason": "fresh",
           "rows": 11466,
           "end": "2026-12-07",
-          "stalenessDays": 2,
+          "stalenessDays": 3,
           "file": "./web/data/usdcny.csv",
           "maxStalenessDays": 10
         },
@@ -225,7 +229,7 @@
           "reason": "fresh",
           "rows": 14020,
           "end": "2026-12-07",
-          "stalenessDays": 2,
+          "stalenessDays": 3,
           "file": "./web/data/usdjpy.csv",
           "maxStalenessDays": 10
         }
@@ -235,58 +239,58 @@
   "series": {
     "sp500_price": {
       "exists": true,
-      "rows": 39840,
+      "rows": 39841,
       "start": "1789-05-01",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "file": "./web/data/sp500.csv"
     },
     "sp500_total_return": {
       "exists": true,
-      "rows": 9807,
+      "rows": 9808,
       "start": "1988-01-04",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "file": "./web/data/sp500-total-return.csv"
     },
     "nasdaq100_price": {
       "exists": true,
-      "rows": 10377,
+      "rows": 10378,
       "start": "1985-10-01",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "file": "./web/data/nasdaq100.csv"
     },
     "nasdaq100_total_return": {
       "exists": true,
-      "rows": 6981,
+      "rows": 6982,
       "start": "1999-03-10",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "file": "./web/data/nasdaq100-total-return.csv"
     },
     "hs300_price": {
       "exists": true,
-      "rows": 5327,
+      "rows": 5328,
       "start": "2005-01-04",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "file": "./web/data/hs300.csv"
     },
     "hs300_total_return": {
       "exists": true,
-      "rows": 5266,
+      "rows": 5268,
       "start": "2005-04-08",
-      "end": "2026-12-08",
+      "end": "2026-12-10",
       "file": "./web/data/hs300-total-return.csv"
     },
     "nikkei225_price": {
       "exists": true,
-      "rows": 11875,
+      "rows": 11876,
       "start": "1979-12-01",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "file": "./web/data/nikkei225.csv"
     },
     "nikkei225_total_return": {
       "exists": true,
-      "rows": 11853,
+      "rows": 11854,
       "start": "1979-12-28",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "file": "./web/data/nikkei225-total-return.csv"
     },
     "usdcny": {
@@ -305,6 +309,6 @@
     }
   },
   "warnings": [],
-  "finishedAt": "2026-12-09T07:47:00.602135+00:00",
-  "durationSeconds": 10.45
+  "finishedAt": "2026-12-10T11:24:35.277883+00:00",
+  "durationSeconds": 74.14
 }
